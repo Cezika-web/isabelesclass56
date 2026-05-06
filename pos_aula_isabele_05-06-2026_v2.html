@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Resumo Pós-Aula — Isabele — CZK English</title>
+<script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=wGSwL33fjxqhbU5vFcYh0nvemorDrydI0da1xLTK6w1b0OdjW1DpAMly6k1xG-qcjnYlQ8voQACkkuYvnhk4KyZCJKAf6NIkrtLGdlrHNRtbvC4Q0ECKRN6dn9sPyVLdYBMx37acjJIl0AqtWL2egUkmT74jvRe4kHxednwoKGO7ouPF_WgmJQAsG_9kCxX19JTSmmBRoWxAJCIAgv9KIGWIT9eYURoVyp-LMqTYEJvie1DztqRY288BC8FlzKJ4m2hf7l4RCzIdOT59AZDg8g" charset="UTF-8"></script><style>
+    :root{
+      --page-bg: #f4f7fa;
+      --card-bg: #fff;
+      --accent: #2f86e6;
+      --accent-dark: #1f6fd1;
+      --green: #36b37e;
+      --muted: #6b7280;
+      --border: #e6eef8;
+      --box-radius: 12px;
+      --card-width: 720px;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      padding:0;
+      background:var(--page-bg);
+      font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    .wrap{
+      min-height:100%;
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      padding:48px 20px;
+    }
+
+    .card{
+      width:100%;
+      max-width:var(--card-width);
+      background:var(--card-bg);
+      border-radius:18px;
+      padding:28px;
+      box-shadow:0 6px 22px rgba(33,47,60,0.06);
+      border:1px solid rgba(15,33,64,0.03);
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-start;
+      gap:12px;
+      margin-bottom:8px;
+    }
+
+    .badge{
+      background:linear-gradient(180deg,#fff,#f2fbff);
+      border:1px solid var(--border);
+      padding:8px 12px;
+      border-radius:999px;
+      color:var(--accent);
+      font-weight:700;
+      font-size:0.85rem;
+    }
+
+    h1{
+      margin:0;
+      font-size:1.3rem;
+      color:#0f1724;
+    }
+
+    .meta{
+      color:var(--muted);
+      font-size:0.92rem;
+      margin-top:6px;
+    }
+
+    .actions{
+      display:flex;
+      gap:10px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius:10px;
+      border:none;
+      background:var(--accent);
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      cursor:pointer;
+      box-shadow:0 6px 14px rgba(47,134,230,0.12);
+    }
+
+    .btn.secondary{
+      background:#fff;
+      color:var(--accent);
+      border:1px solid var(--border);
+      box-shadow:none;
+    }
+
+    main{margin-top:18px;}
+    section{margin-top:18px;}
+
+    .panel{
+      background:#fbfdff;
+      border-radius:12px;
+      padding:16px;
+      border:1px solid var(--border);
+    }
+
+    .outline-card{
+      border-radius:10px;
+      border:1px solid var(--border);
+      padding:16px;
+      background:#fff;
+    }
+
+    /* Vocabulary boxes */
+    .vocab-grid{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top:10px;
+    }
+
+    .vocab{
+      flex:1;
+      min-width:220px;
+      border-radius:10px;
+      padding:14px;
+      border:2px solid #dfeefe;
+      background:#fff;
+    }
+
+    .vocab.green{
+      border-color:#c9f3dc;
+      background:#f5fff6;
+    }
+
+    .vocab h3{
+      margin:0;
+      font-size:1rem;
+      color:#154360;
+    }
+
+    .vocab p{
+      margin:8px 0 0 0;
+      color:var(--muted);
+      font-size:0.95rem;
+    }
+
+    /* Transcrição / gravação buttons */
+    .media-row{
+      display:flex;
+      gap:14px;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+
+    .media-btn{
+      background:#fff;
+      border:1px solid var(--border);
+      padding:12px 16px;
+      border-radius:10px;
+      font-weight:700;
+      color:var(--accent);
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      min-width:200px;
+      justify-content:center;
+    }
+
+    /* Homework box */
+    .homework{
+      background:#f3fff6;
+      border:1px solid #d7f5df;
+      border-radius:10px;
+      padding:14px;
+      margin-top:10px;
+    }
+
+    /* ===== TALK TIME – TABELA RETANGULAR ===== */
+    .speaking{
+      margin-top:18px;
+      padding:16px;
+      border-radius:12px;
+      background:linear-gradient(180deg,#ffffff,#fbfdff);
+      border:1px solid var(--border);
+      max-width:640px;
+    }
+
+    .speaking h2{
+      margin:0 0 10px 0;
+      font-size:1.05rem;
+      color:#0f1724;
+    }
+
+    .talk-table{
+      width:100%;
+      border-collapse:collapse;
+      border-radius:10px;
+      overflow:hidden;
+      background:#fff;
+      border:1px solid #e1e9f5;
+      font-size:0.9rem;
+    }
+
+    .talk-table th,
+    .talk-table td{
+      padding:8px 10px;
+      text-align:left;
+    }
+
+    .talk-table th{
+      background:#eef4ff;
+      color:#1b3556;
+      font-weight:700;
+      border-bottom:1px solid #dde6fa;
+    }
+
+    .row-teacher{
+      background:#e7f2ff; /* azul clarinho */
+    }
+
+    .row-student{
+      background:#e8f7ef; /* verde clarinho */
+    }
+
+    .talk-label{
+      font-weight:700;
+    }
+
+    .talk-percent{
+      font-weight:700;
+      color:#0f1724;
+    }
+
+    .talk-time{
+      color:var(--muted);
+    }
+
+    footer{
+      margin-top:20px;
+      color:var(--muted);
+      font-size:0.9rem;
+      text-align:center;
+    }
+
+    /* responsive */
+    @media (max-width:720px){
+      .card{padding:18px;border-radius:14px;}
+      .vocab-grid{flex-direction:column;}
+      .media-row{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+<article class="card" role="main">
+<header>
+<div>
+<div style="display:flex;gap:10px;align-items:center;">
+<span class="badge">PÓS-AULA</span>
+<h1>How We Feel — Can, Can't &amp; Modal Verbs</h1>
+</div>
+<div class="meta" style="margin-top:8px;"><strong>Professor:</strong> César  •  <strong>Aluno:</strong> Isabele  •  <strong>Data:</strong> 05/06/2026</div>
+</div>
+<div class="actions">
+<a class="btn" href="#" onclick="window.print();return false;">Imprimir / Salvar PDF</a>
+</div>
+</header>
+<main>
+<section class="panel">
+<p style="margin:0;font-weight:600;color:#08325a;">Resumo da aula sobre o diálogo do mercado, vocabulário de sentimentos/reações, expressões em contexto, can/can’t e modal verbs.</p>
+</section>
+<section>
+<h2 style="margin-bottom:8px;">Resumo da Aula</h2>
+<div class="outline-card">
+<p style="margin:0 0 8px 0;">
+  O ponto principal da aula foi a atividade de <strong>Language Warm-Up</strong> com o diálogo entre Andrew e Coral no mercado. Trabalhamos a leitura e compreensão do texto, com foco nas expressões em negrito e sublinhadas, entendendo o significado delas pelo contexto da conversa.
+</p>
+<p style="margin:0 0 8px 0;">
+  No diálogo, Andrew está resfriado e Coral reage com expressões naturais como <em>Bless you!</em> e <em>I'm sorry to hear that</em>. Também vimos frases usadas para mudar de assunto, perguntar sobre a vida da outra pessoa e dar conselhos, como <em>Enough about me</em>, <em>What are you up to?</em>, <em>You should...</em> e <em>Will do</em>.
+</p>
+<p style="margin:0 0 8px 0;">
+  A atividade de compreensão exigia responder perguntas sobre por que os personagens disseram certas frases. Isso ajudou a perceber que muitas expressões não devem ser traduzidas palavra por palavra: é preciso entender a intenção comunicativa. Por exemplo, <em>Enough about me</em> foi usado para mudar o foco da conversa, e <em>Will do</em> mostrou que Andrew aceitou seguir o conselho de Coral.
+</p>
+<p style="margin:0 0 8px 0;">
+  Depois, passamos para <strong>can</strong> e <strong>can’t</strong> para falar de habilidade e possibilidade, usando exemplos como <em>He can play three instruments</em>, <em>I can't work this afternoon</em> e <em>Can you play the piano?</em>. Também discutimos a entonação de <em>can</em> e <em>can't</em>, porque no inglês falado a diferença pode estar mais no ritmo e na ênfase do que em uma pronúncia muito separada.
+</p>
+<p style="margin:0;">
+  Por fim, fizemos uma explicação mais ampla sobre <strong>modal verbs</strong>, como <em>can</em>, <em>should</em>, <em>will</em> e <em>would</em>. A ideia foi entender que eles modificam o verbo principal e ajudam a criar sentidos como habilidade, conselho, futuro, decisão ou hipótese.
+</p>
+</div>
+</section>
+<section>
+<h2 style="margin-bottom:8px;">Key Vocabulary</h2>
+<div class="vocab-grid">
+<div class="vocab">
+<h3>Enough about me</h3>
+<p style="margin-top:8px;font-size:0.92rem;color:var(--muted);">
+<em>(pt) chega de falar de mim / mudando de assunto</em><br/>
+<small>Enough about me. How's Ben doing?</small>
+</p>
+</div>
+<div class="vocab green">
+<h3>What are you up to?</h3>
+<p style="margin-top:8px;font-size:0.92rem;color:var(--muted);">
+<em>(pt) o que você anda fazendo?</em><br/>
+<small>What are you up to these days?</small>
+</p>
+</div>
+</div>
+</section>
+<!-- NOVOS TÓPICOS: VOCABULÁRIO DA AULA, FRASES MODELO, CORREÇÕES -->
+<section>
+<h2 style="margin-bottom:8px;">Vocabulário da aula</h2>
+<div class="outline-card">
+<h3 style="margin-top:0;">Expressões do diálogo</h3>
+<ul>
+<li><strong>Bless you!</strong> – saúde! / Deus te abençoe! (quando alguém espirra)</li>
+<li><strong>I'm sorry to hear that.</strong> – sinto muito por ouvir isso</li>
+<li><strong>It's nothing serious.</strong> – não é nada sério</li>
+<li><strong>I feel awful.</strong> – eu me sinto péssimo(a)</li>
+<li><strong>Enough about me.</strong> – chega de falar de mim / mudando de assunto</li>
+<li><strong>How's Ben doing?</strong> – como o Ben está?</li>
+<li><strong>What are you up to?</strong> – o que você anda fazendo?</li>
+<li><strong>These days</strong> – esses dias / ultimamente</li>
+<li><strong>Actually</strong> – na verdade</li>
+<li><strong>Good memory!</strong> – boa memória!</li>
+<li><strong>Right now</strong> – agora / neste momento</li>
+<li><strong>That's good advice.</strong> – esse é um bom conselho</li>
+<li><strong>Will do.</strong> – pode deixar / farei isso</li>
+<li><strong>Take care.</strong> – se cuida</li>
+<li><strong>Feel better!</strong> – melhoras!</li>
+</ul>
+<h3>Vocabulário do contexto</h3>
+<ul>
+<li><strong>cold</strong> – resfriado</li>
+<li><strong>sneeze</strong> – espirrar</li>
+<li><strong>cough</strong> – tossir</li>
+<li><strong>oranges</strong> – laranjas</li>
+<li><strong>juice</strong> – suco</li>
+<li><strong>nap</strong> – cochilo</li>
+<li><strong>talented kid</strong> – criança talentosa</li>
+<li><strong>instruments</strong> – instrumentos</li>
+<li><strong>piano</strong> – piano</li>
+<li><strong>guitar</strong> – violão/guitarra</li>
+<li><strong>violin</strong> – violino</li>
+<li><strong>memory</strong> – memória</li>
+<li><strong>middle of the afternoon</strong> – meio da tarde</li>
+</ul>
+<h3>Can / Can't e abilities</h3>
+<ul>
+<li><strong>can</strong> – conseguir / poder</li>
+<li><strong>can't</strong> – não conseguir / não poder</li>
+<li><strong>ability</strong> – habilidade</li>
+<li><strong>possibility</strong> – possibilidade</li>
+<li><strong>play three instruments</strong> – tocar três instrumentos</li>
+<li><strong>work this afternoon</strong> – trabalhar esta tarde</li>
+<li><strong>play the piano</strong> – tocar piano</li>
+<li><strong>cook</strong> – cozinhar</li>
+<li><strong>draw</strong> – desenhar</li>
+<li><strong>speak English</strong> – falar inglês</li>
+</ul>
+<h3>Modal verbs</h3>
+<ul>
+<li><strong>modal verb</strong> – verbo modal</li>
+<li><strong>can</strong> – indica habilidade/possibilidade</li>
+<li><strong>should</strong> – indica conselho</li>
+<li><strong>will</strong> – indica futuro/decisão</li>
+<li><strong>would</strong> – indica hipótese, educação ou ideia condicional</li>
+<li><strong>base form of the verb</strong> – forma base do verbo</li>
+<li><strong>main verb</strong> – verbo principal</li>
+</ul>
+<h3>Pronúncia e sons parecidos</h3>
+<ul>
+<li><strong>intonation</strong> – entonação</li>
+<li><strong>stress</strong> – ênfase / destaque na fala</li>
+<li><strong>can</strong> – pode / consegue</li>
+<li><strong>can't</strong> – não pode / não consegue</li>
+<li><strong>marry</strong> – casar</li>
+<li><strong>Mary</strong> – nome próprio</li>
+<li><strong>merry</strong> – alegre / feliz</li>
+</ul>
+</div>
+</section>
+<section>
+<h2 style="margin-bottom:8px;">Frases modelo da aula</h2>
+<div class="outline-card">
+<ul>
+<li>Bless you, Andrew!</li>
+<li>It's nothing serious, but I just can't work this afternoon.</li>
+<li>I feel awful.</li>
+<li>I'm sorry to hear that.</li>
+<li>Enough about me. How's Ben doing?</li>
+<li>He can play three instruments now: piano, guitar, and violin.</li>
+<li>He's a talented kid.</li>
+<li>What are you up to?</li>
+<li>I'm not working right now.</li>
+<li>You should buy some oranges and go home.</li>
+<li>Make some juice.</li>
+<li>Then take a nice nap.</li>
+<li>That's good advice.</li>
+<li>Will do.</li>
+<li>Take care. And feel better!</li>
+<li>I can play the guitar.</li>
+<li>I can't cook.</li>
+<li>Can you play the piano?</li>
+</ul>
+</div>
+</section>
+<!-- ✅ NOVA SEÇÃO FIXA: CORREÇÕES IMPORTANTES -->
+<section>
+<h2 style="margin-bottom:8px;">Correções importantes</h2>
+<div class="outline-card">
+<ul>
+<li><strong>Expressões por contexto, não palavra por palavra</strong><br/>
+  A atividade principal mostrou que expressões como <em>Enough about me</em>, <em>What are you up to?</em> e <em>Will do</em> precisam ser entendidas pela intenção da fala, não só pela tradução literal.</li>
+<li><strong>Enough about me</strong><br/>
+  Não significa apenas “suficiente sobre mim”. No diálogo, Andrew usa a expressão para mudar o assunto: <em>Enough about me. How's Ben doing?</em></li>
+<li><strong>What are you up to?</strong><br/>
+  A expressão foi trabalhada como “o que você anda fazendo?” ou “o que você está fazendo/planejando?”, dependendo do contexto.</li>
+<li><strong>Will do</strong><br/>
+  Não é uma frase sobre futuro genérico. No diálogo, significa algo como “pode deixar”, indicando que Andrew aceitou o conselho de Coral.</li>
+<li><strong>Bless you</strong><br/>
+  Foi usada depois de Andrew espirrar. Em português, o equivalente mais natural é “saúde!”.</li>
+<li><strong>❌ I can to play → ✅ I can play</strong><br/>
+  Depois de <strong>can</strong>, usamos o verbo principal na forma base, sem <em>to</em>.</li>
+<li><strong>❌ I can't to work → ✅ I can't work</strong><br/>
+  A regra continua na negativa: depois de <strong>can't</strong>, o verbo fica na forma base.</li>
+<li><strong>❌ Can you to play piano? → ✅ Can you play the piano?</strong><br/>
+  Em perguntas com <strong>can</strong>, usamos <em>Can + subject + base verb</em>. Para instrumentos, normalmente usamos <strong>the</strong>: <em>play the piano</em>.</li>
+<li><strong>Can x Can't:</strong><br/>
+  A diferença na fala pode estar muito ligada à entonação. Em frases afirmativas, o verbo principal costuma receber mais força: <em>I can PLAY</em>. Em frases negativas, <strong>can't</strong> recebe mais destaque: <em>I CAN'T play</em>.</li>
+<li><strong>Modal verbs:</strong><br/>
+  Modais como <em>can</em>, <em>should</em>, <em>will</em> e <em>would</em> modificam o verbo principal. O objetivo não é só traduzir o modal, mas entender a função dele na frase.</li>
+<li><strong>Pronúncia:</strong><br/>
+  Revisamos sons próximos como <em>marry</em>, <em>Mary</em> e <em>merry</em>. Essas palavras podem soar muito parecidas dependendo do sotaque, então o contexto ajuda bastante.</li>
+</ul>
+</div>
+</section>
+<!-- ✅ FIM DA NOVA SEÇÃO -->
+<section>
+<h2 style="margin-bottom:8px;">Transcrição &amp; Gravação</h2>
+<div class="media-row">
+<!-- Transcrição sem link (apenas botão) -->
+<a class="media-btn" href="#" role="button">📄 Acessar transcrição</a>
+<!-- Vídeo da aula com o link que você mandou -->
+<a class="media-btn" href="https://youtu.be/zuXiXQNUjiY" rel="noopener noreferrer" role="button" style="background:linear-gradient(180deg,#1f6fd1,#2f86e6);color:#fff;border:none;min-width:260px;" target="_blank">
+              🎥 Assistir gravação (acesso privado)
+            </a>
+</div>
+</section>
+<!-- ===== TABELA DE DISTRIBUIÇÃO DE FALA ===== -->
+<section aria-label="Distribuição de fala" class="speaking">
+<h2>Tempo de Fala (Talk Time)</h2>
+<table class="talk-table">
+<thead>
+<tr>
+<th>Quem falou</th>
+<th>Porcentagem</th>
+<th>Duração aproximada</th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-teacher">
+<td><span class="talk-label">César (Professor)</span></td>
+<td><span class="talk-percent">66%</span></td>
+<td class="talk-time">~40 minutos</td>
+</tr>
+<tr class="row-student">
+<td><span class="talk-label">Isabele</span></td>
+<td><span class="talk-percent">34%</span></td>
+<td class="talk-time">~20 minutos</td>
+</tr>
+</tbody>
+</table>
+</section>
+<!-- ===== FIM TABELA ===== -->
+<section>
+<h2 style="margin-bottom:8px;">Homework</h2>
+<div class="homework">
+<p style="margin:0;">
+  📌 <strong>Lição de casa:</strong> LEMBRAR de LER O POS AULA DE 2 A 3X NA SEMANA
+</p>
+</div>
+<div style="margin-top:14px;">
+<a class="btn" href="https://wa.me" style="background:#25D366;border-radius:10px;box-shadow:none;">
+              💬 Falar comigo no WhatsApp
+            </a>
+</div>
+</section>
+</main>
+<footer>
+<p style="margin:18px 0 0 0;color:var(--muted);font-size:0.9rem;">
+          © 2025 CZK English • Este conteúdo é exclusivo para fins educacionais. • Suporte: czkenglish@gmail.com
+        </p>
+</footer>
+</article>
+</div>
+</body>
+</html>
